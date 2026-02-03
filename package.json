@@ -1,0 +1,18 @@
+{
+  "name": "rss-skill",
+  "version": "1.0.0",
+  "description": "RSS feed reader and monitor for OpenClaw agents",
+  "main": "index.js",
+  "bin": {
+    "rss": "./cli.js"
+  },
+  "scripts": {
+    "test": "echo 'Run: node cli.js --help'"
+  },
+  "keywords": ["openclaw", "clawd", "rss", "feed", "news", "atom"],
+  "author": "SecureSkills",
+  "license": "MIT",
+  "dependencies": {
+    "rss-parser": "^3.13.0"
+  }
+}
